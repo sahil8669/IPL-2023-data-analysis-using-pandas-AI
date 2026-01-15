@@ -1,0 +1,569 @@
+UNNAMED:_0,PLAYER,BASE_PRICE,TYPE,SOLD_PRICE,COST_IN_$_(000),2022_SQUAD,TEAM,SOLD_FLAG,SOLD_PRICE_CAPPED
+0,Shivam Mavi,4000000.0,BOWLER,6.0,720.0,KKR,Gujarat Titans,1,6.0
+1,Joshua Little,5000000.0,BOWLER,4.4,528.0,,Gujarat Titans,1,4.4
+2,Kane Williamson,20000000.0,BATSMAN,2.0,240.0,SRH,Gujarat Titans,1,2.0
+3,K.S. Bharat,2000000.0,WICKETKEEPER,1.2,144.0,DC,Gujarat Titans,1,1.2
+4,Mohit Sharma,5000000.0,BOWLER,0.5,60.0,,Gujarat Titans,1,0.5
+5,Odean Smith,5000000.0,ALL-ROUNDER,0.5,60.0,PBKS,Gujarat Titans,1,0.5
+6,Urvil Patel,2000000.0,WICKETKEEPER,0.2,24.0,,Gujarat Titans,1,0.2
+7,Rahul Tewatia,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+8,Pradeep Sangwan,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+9,Rashid Khan,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+10,R. Sai Kishore,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+11,Yash Dayal,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+12,Noor Ahmad,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+13,Wriddhiman Saha,,WICKETKEEPER,0.0,0.0,GT,Gujarat Titans,0,0.0
+14,Vijay Shankar,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+15,Shubman Gill,,BATSMAN,0.0,0.0,GT,Gujarat Titans,0,0.0
+16,Hardik Pandya,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+17,B. Sai Sudharsan,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+18,Alzarri Joseph,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+19,Abhinav Sadarangani,,BATSMAN,0.0,0.0,GT,Gujarat Titans,0,0.0
+20,Darshan Nalkande,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+21,David Miller,,BATSMAN,0.0,0.0,GT,Gujarat Titans,0,0.0
+22,Matthew Wade,,WICKETKEEPER,0.0,0.0,GT,Gujarat Titans,0,0.0
+23,Jayant Yadav,,ALL-ROUNDER,0.0,0.0,GT,Gujarat Titans,0,0.0
+24,Mohammad Shami,,BOWLER,0.0,0.0,GT,Gujarat Titans,0,0.0
+25,Ben Stokes,20000000.0,ALL-ROUNDER,16.25,1950.0,,Chennai Super Kings,1,16.144999999999996
+26,Kyle Jamieson,10000000.0,BOWLER,1.0,120.0,,Chennai Super Kings,1,1.0
+27,Nishant Sindhu,2000000.0,ALL-ROUNDER,0.6,72.0,,Chennai Super Kings,1,0.6
+28,Ajinkya Rahane,5000000.0,BATSMAN,0.5,60.0,KKR,Chennai Super Kings,1,0.5
+29,Bhagath Varma,2000000.0,ALL-ROUNDER,0.2,24.0,CSK,Chennai Super Kings,1,0.2
+30,Ajay Mandal,2000000.0,ALL-ROUNDER,0.2,24.0,,Chennai Super Kings,1,0.2
+31,Shaik Rasheed,2000000.0,BATSMAN,0.2,24.0,,Chennai Super Kings,1,0.2
+32,Ravindra Jadeja,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+33,Rajvardhan Hangargekar,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+34,Prashant Solanki,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+35,Ruturaj Gaikwad,,BATSMAN,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+36,Tushar Deshpande,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+37,Mukesh Choudhary,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+38,Subhranshu Senapati,,BATSMAN,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+39,Simarjeet Singh,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+40,Shivam Dube,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+41,Matheesha Pathirana,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+42,Devon Conway,,BATSMAN,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+43,Deepak Chahar,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+44,Ambati Rayudu,,BATSMAN,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+45,Dwaine Pretorius,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+46,Maheesh Theekshana,,BOWLER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+47,Moeen Ali,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+48,Mitchell Santner,,ALL-ROUNDER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+49,MS Dhoni,,WICKETKEEPER,0.0,0.0,CSK,Chennai Super Kings,0,0.0
+50,Mukesh Kumar,2000000.0,BOWLER,5.5,660.0,,Delhi Capitals,1,5.5
+51,Rilee Rossouw,20000000.0,BATSMAN,4.6,552.0,,Delhi Capitals,1,4.6
+52,Manish Pandey,10000000.0,BATSMAN,2.4,288.0,LSG,Delhi Capitals,1,2.4
+53,Phil Salt,20000000.0,WICKETKEEPER,2.0,240.0,,Delhi Capitals,1,2.0
+54,Ishant Sharma,5000000.0,BOWLER,0.5,60.0,,Delhi Capitals,1,0.5
+55,Ripal Patel,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+56,Pravin Dubey,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+57,Rishabh Pant,,WICKETKEEPER,0.0,0.0,DC,Delhi Capitals,0,0.0
+58,Prithvi Shaw,,BATSMAN,0.0,0.0,DC,Delhi Capitals,0,0.0
+59,Syed Khaleel Ahmed,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+60,Yash Dhull,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+61,Vicky Ostwal,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+62,Mustafizur Rahman,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+63,Sarfaraz Khan,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+64,Rovman Powell,,BATSMAN,0.0,0.0,DC,Delhi Capitals,0,0.0
+65,Lalit Yadav,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+66,Axar Patel,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+67,Anrich Nortje,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+68,Aman Khan (T),,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+69,Chetan Sakariya,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+70,David Warner,,BATSMAN,0.0,0.0,DC,Delhi Capitals,0,0.0
+71,Lungisani Ngidi,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+72,Kuldeep Yadav,,BOWLER,0.0,0.0,DC,Delhi Capitals,0,0.0
+73,Kamlesh Nagarkoti,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+74,Mitchell Marsh,,ALL-ROUNDER,0.0,0.0,DC,Delhi Capitals,0,0.0
+75,Shakib Al Hasan,1500000.0,ALL-ROUNDER,1.5,180.0,,Kolkata Knight Riders,1,1.5
+76,David Wiese,10000000.0,ALL-ROUNDER,1.0,120.0,,Kolkata Knight Riders,1,1.0
+77,N. Jagadeesan,2000000.0,WICKETKEEPER,0.9,108.0,CSK,Kolkata Knight Riders,1,0.9
+78,Vaibhav Arora,2000000.0,BOWLER,0.6,72.0,PBKS,Kolkata Knight Riders,1,0.6
+79,Litton Das,5000000.0,WICKETKEEPER,0.5,60.0,,Kolkata Knight Riders,1,0.5
+80,Mandeep Singh,5000000.0,BATSMAN,0.5,60.0,DC,Kolkata Knight Riders,1,0.5
+81,Kulwant Khejroliya,2000000.0,BOWLER,0.2,24.0,,Kolkata Knight Riders,1,0.2
+82,Suyash Sharma,2000000.0,BOWLER,0.2,24.0,,Kolkata Knight Riders,1,0.2
+83,Sunil Narine,,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+84,Shreyas Iyer,,BATSMAN,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+85,Tim Southee,,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+86,Umesh Yadav,,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+87,Varun Chakaravarthy,,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+88,Shardul Thakur (T),,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+89,Venkatesh Iyer,,ALL-ROUNDER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+90,Harshit Rana,,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+91,Anukul Roy,,ALL-ROUNDER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+92,Andre Russell,,ALL-ROUNDER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+93,Lockie Ferguson (T),,BOWLER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+94,Nitish Rana,,ALL-ROUNDER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+95,Rahmanullah Gurbaz (T),,WICKETKEEPER,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+96,Rinku Singh,,BATSMAN,0.0,0.0,KKR,Kolkata Knight Riders,0,0.0
+97,Sam Curran,20000000.0,ALL-ROUNDER,18.5,2220.0,,Punjab Super Kings,1,16.144999999999996
+98,Sikandar Raza,5000000.0,ALL-ROUNDER,0.5,60.0,,Punjab Super Kings,1,0.5
+99,Harpreet Bhatia,2000000.0,BATSMAN,0.4,48.0,,Punjab Super Kings,1,0.4
+100,Mohit Rathee,2000000.0,ALL-ROUNDER,0.2,24.0,,Punjab Super Kings,1,0.2
+101,Vidwath Kaverappa,2000000.0,BOWLER,0.2,24.0,,Punjab Super Kings,1,0.2
+102,Shivam Singh,5000000.0,WICKETKEEPER,0.2,24.0,,Punjab Super Kings,1,0.2
+103,Liam Livingstone,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+104,Baltej Singh Dhanda,,BOWLER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+105,Atharva Taide,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+106,Bhanuka Rajapakse,,BATSMAN,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+107,Jitesh Sharma,,WICKETKEEPER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+108,Nathan Ellis,,BOWLER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+109,Jonny Bairstow,,WICKETKEEPER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+110,Kagiso Rabada,,BOWLER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+111,Harpreet Brar,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+112,Shahrukh Khan,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+113,Shikhar Dhawan,,BATSMAN,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+114,Rahul Chahar,,BOWLER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+115,Arshdeep Singh,,BOWLER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+116,Prabhsimran Singh,,WICKETKEEPER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+117,Raj Angad Bawa,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+118,Rishi Dhawan,,ALL-ROUNDER,0.0,0.0,PBKS,Punjab Super Kings,0,0.0
+119,Nicholas Pooran,20000000.0,WICKETKEEPER,16.0,1920.0,SRH,Lucknow Super Giants,1,16.0
+120,Daniel Sams,7500000.0,ALL-ROUNDER,0.75,90.0,MI,Lucknow Super Giants,1,0.75
+121,Jaydev Unadkat,5000000.0,BOWLER,0.5,60.0,MI,Lucknow Super Giants,1,0.5
+122,Naveen Ul Haq,5000000.0,BOWLER,0.5,60.0,,Lucknow Super Giants,1,0.5
+123,Amit Mishra,5000000.0,BOWLER,0.5,60.0,,Lucknow Super Giants,1,0.5
+124,Romario Shepherd,5000000.0,ALL-ROUNDER,0.5,60.0,SRH,Lucknow Super Giants,1,0.5
+125,Yash Thakur,2000000.0,BOWLER,0.45,54.0,,Lucknow Super Giants,1,0.45
+126,Swapnil Singh,2000000.0,ALL-ROUNDER,0.2,24.0,,Lucknow Super Giants,1,0.2
+127,Yudhvir Charak,2000000.0,ALL-ROUNDER,0.2,24.0,,Lucknow Super Giants,1,0.2
+128,Prerak Mankad,2000000.0,ALL-ROUNDER,0.2,24.0,PBKS,Lucknow Super Giants,1,0.2
+129,Mark Wood,,BOWLER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+130,Marcus Stoinis,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+131,Mayank Yadav,,BOWLER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+132,Mohsin Khan,,BOWLER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+133,Quinton De Kock,,WICKETKEEPER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+134,Manan Vohra,,BATSMAN,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+135,Ravi Bishnoi,,BOWLER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+136,Deepak Hooda,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+137,Ayush Badoni,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+138,Avesh Khan,,BOWLER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+139,K. Gowtham,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+140,Karan Sharma,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+141,Krunal Pandya,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+142,KL Rahul,,BATSMAN,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+143,Kyle Mayers,,ALL-ROUNDER,0.0,0.0,LSG,Lucknow Super Giants,0,0.0
+144,Cameron Green,20000000.0,ALL-ROUNDER,17.5,2100.0,,Mumbai Indians,1,16.144999999999996
+145,Jhye Richardson,1500000.0,BOWLER,1.5,180.0,,Mumbai Indians,1,1.5
+146,Piyush Chawla,5000000.0,BOWLER,0.5,60.0,,Mumbai Indians,1,0.5
+147,Raghav Goyal,2000000.0,BOWLER,0.2,24.0,,Mumbai Indians,1,0.2
+148,Shams Mulani,2000000.0,ALL-ROUNDER,0.2,24.0,,Mumbai Indians,1,0.2
+149,Nehal Wadhera,2000000.0,ALL-ROUNDER,0.2,24.0,,Mumbai Indians,1,0.2
+150,Vishnu Vinod,2000000.0,WICKETKEEPER,0.2,24.0,SRH,Mumbai Indians,1,0.2
+151,Duan Jansen,2000000.0,ALL-ROUNDER,0.2,24.0,,Mumbai Indians,1,0.2
+152,Ramandeep Singh,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+153,N. Tilak Varma,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+154,Mohd. Arshad Khan,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+155,Rohit Sharma,,BATSMAN,0.0,0.0,MI,Mumbai Indians,0,0.0
+156,Suryakumar Yadav,,BATSMAN,0.0,0.0,MI,Mumbai Indians,0,0.0
+157,Kumar Kartikeya Singh,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+158,Tristan Stubbs*,,WICKETKEEPER,0.0,0.0,MI,Mumbai Indians,0,0.0
+159,Tim David,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+160,Hrithik Shokeen,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+161,Arjun Tendulkar,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+162,Akash Madhwal,,BOWLER,0.0,0.0,MI,Mumbai Indians,0,0.0
+163,Dewald Brevis,,BATSMAN,0.0,0.0,MI,Mumbai Indians,0,0.0
+164,Ishan Kishan,,WICKETKEEPER,0.0,0.0,MI,Mumbai Indians,0,0.0
+165,Jasprit Bumrah,,BOWLER,0.0,0.0,MI,Mumbai Indians,0,0.0
+166,Jason Behrendorff (T),,BOWLER,0.0,0.0,MI,Mumbai Indians,0,0.0
+167,Jofra Archer,,ALL-ROUNDER,0.0,0.0,MI,Mumbai Indians,0,0.0
+168,Will Jacks,1500000.0,BATSMAN,3.2,384.0,,Royal Challengers Banglore,1,3.2
+169,Reece Topley,7500000.0,BOWLER,1.9,228.0,,Royal Challengers Banglore,1,1.9
+170,Rajan Kumar,2000000.0,BOWLER,0.7,84.0,,Royal Challengers Banglore,1,0.7
+171,Avinash Singh,2000000.0,BOWLER,0.6,72.0,,Royal Challengers Banglore,1,0.6
+172,Manoj Bhandage,2000000.0,ALL-ROUNDER,0.2,24.0,,Royal Challengers Banglore,1,0.2
+173,Sonu Yadav,2000000.0,ALL-ROUNDER,0.2,24.0,,Royal Challengers Banglore,1,0.2
+174,Himanshu Sharma,2000000.0,BOWLER,0.2,24.0,,Royal Challengers Banglore,1,0.2
+175,Rajat Patidar,,BATSMAN,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+176,Mahipal Lomror,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+177,Shahbaz Ahamad,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+178,Mohammed Siraj,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+179,Wanindu Hasaranga,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+180,Karn Sharma,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+181,Virat Kohli,,BATSMAN,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+182,Suyash Prabhudessai,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+183,Siddharth Kaul,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+184,Finn Allen,,BATSMAN,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+185,David Willey,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+186,Anuj Rawat,,WICKETKEEPER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+187,Akash Deep,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+188,Dinesh Karthik,,WICKETKEEPER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+189,Faf Du Plessis,,BATSMAN,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+190,Harshal Patel,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+191,Glenn Maxwell,,ALL-ROUNDER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+192,Josh Hazlewood,,BOWLER,0.0,0.0,RCB,Royal Challengers Banglore,0,0.0
+193,Jason Holder,20000000.0,ALL-ROUNDER,5.75,690.0,LSG,Rajasthan Royals,1,5.75
+194,Adam Zampa,1500000.0,BOWLER,1.5,180.0,,Rajasthan Royals,1,1.5
+195,Joe Root,10000000.0,BATSMAN,1.0,120.0,,Rajasthan Royals,1,1.0
+196,Donovan Ferreira,2000000.0,WICKETKEEPER,0.5,60.0,,Rajasthan Royals,1,0.5
+197,K.M. Asif,3000000.0,BOWLER,0.3,36.0,CSK,Rajasthan Royals,1,0.3
+198,Kunal Rathore,2000000.0,WICKETKEEPER,0.2,24.0,,Rajasthan Royals,1,0.2
+199,Abdul P A,2000000.0,ALL-ROUNDER,0.2,24.0,,Rajasthan Royals,1,0.2
+200,Akash Vashisht,2000000.0,ALL-ROUNDER,0.2,24.0,,Rajasthan Royals,1,0.2
+201,Murugan Ashwin,2000000.0,BOWLER,0.2,24.0,MI,Rajasthan Royals,1,0.2
+202,Sanju Samson,,WICKETKEEPER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+203,Riyan Parag,,ALL-ROUNDER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+204,R. Ashwin,,ALL-ROUNDER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+205,Shimron Hetmyer,,BATSMAN,0.0,0.0,RR,Rajasthan Royals,0,0.0
+206,Trent Boult,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+207,Prasidh Krishna,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+208,Yuzvendra Chahal,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+209,Yashasvi Jaiswal,,BATSMAN,0.0,0.0,RR,Rajasthan Royals,0,0.0
+210,K.C Cariappa,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+211,Dhruv Jurel,,WICKETKEEPER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+212,Devdutt Padikkal,,BATSMAN,0.0,0.0,RR,Rajasthan Royals,0,0.0
+213,Jos Buttler,,WICKETKEEPER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+214,Kuldeep Sen,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+215,Navdeep Saini,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+216,Kuldip Yadav,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+217,Obed Mccoy,,BOWLER,0.0,0.0,RR,Rajasthan Royals,0,0.0
+218,Harry Brook,15000000.0,BATSMAN,13.25,1590.0,,Sunrisers Hyderabad,1,13.25
+219,Mayank Agarwal,10000000.0,BATSMAN,8.25,990.0,PBKS,Sunrisers Hyderabad,1,8.25
+220,Heinrich Klaasen,10000000.0,WICKETKEEPER,5.25,630.0,,Sunrisers Hyderabad,1,5.25
+221,Vivrant Sharma,2000000.0,ALL-ROUNDER,2.6,312.0,,Sunrisers Hyderabad,1,2.6
+222,Adil Rashid,20000000.0,BOWLER,2.0,240.0,,Sunrisers Hyderabad,1,2.0
+223,Mayank Dagar,2000000.0,ALL-ROUNDER,1.8,216.0,,Sunrisers Hyderabad,1,1.8
+224,Akeal Hosein,10000000.0,BOWLER,1.0,120.0,,Sunrisers Hyderabad,1,1.0
+225,Mayank Markande,5000000.0,BOWLER,0.5,60.0,MI,Sunrisers Hyderabad,1,0.5
+226,Upendra Singh Yadav,2000000.0,WICKETKEEPER,0.25,30.0,,Sunrisers Hyderabad,1,0.25
+227,Nitish Kumar Reddy,2000000.0,WICKETKEEPER,0.2,24.0,,Sunrisers Hyderabad,1,0.2
+228,Samarth Vyas,2000000.0,ALL-ROUNDER,0.2,24.0,,Sunrisers Hyderabad,1,0.2
+229,Anmolpreet Singh,2000000.0,BATSMAN,0.2,24.0,MI,Sunrisers Hyderabad,1,0.2
+230,Sanvir Singh,2000000.0,ALL-ROUNDER,0.2,24.0,,Sunrisers Hyderabad,1,0.2
+231,Marco Jansen,,ALL-ROUNDER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+232,Rahul Tripathi,,BATSMAN,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+233,Umran Malik,,BOWLER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+234,Washington Sundar,,ALL-ROUNDER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+235,Kartik Tyagi,,BOWLER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+236,T. Natarajan,,BOWLER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+237,Fazalhaq Farooqi,,BOWLER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+238,Abdul Samad,,BATSMAN,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+239,Abhishek Sharma,,ALL-ROUNDER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+240,Aiden Markram,,BATSMAN,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+241,Bhuvneshwar Kumar,,BOWLER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+242,Glenn Phillips,,WICKETKEEPER,0.0,0.0,SRH,Sunrisers Hyderabad,0,0.0
+243,Tom Banton,20000000.0,WICKETKEEPER,,,,Unsold,0,
+244,Kusal Mendis,5000000.0,WICKETKEEPER,,,,Unsold,0,
+245,Chris Jordan,20000000.0,BOWLER,,,CSK,Unsold,0,
+246,Adam Milne,20000000.0,BOWLER,,,CSK,Unsold,0,
+247,Mujeeb Rahman,10000000.0,BOWLER,,,,Unsold,0,
+248,Tabraiz Shamsi,10000000.0,BOWLER,,,,Unsold,0,
+249,Shubham Khajuria,2000000.0,BATSMAN,,,,Unsold,0,
+250,Rohan Kunnummal,2000000.0,BATSMAN,,,,Unsold,0,
+251,Chethan L.R.,2000000.0,BATSMAN,,,,Unsold,0,
+252,Himmat Singh,2000000.0,BATSMAN,,,,Unsold,0,
+253,Corbin Bosch,2000000.0,ALL-ROUNDER,,,RR,Unsold,0,
+254,Priyam Garg,2000000.0,ALL-ROUNDER,,,SRH,Unsold,0,
+255,Saurabh Kumar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+256,Shashank Singh,2000000.0,ALL-ROUNDER,,,SRH,Unsold,0,
+257,Mohammed Azharuddeen,2000000.0,WICKETKEEPER,,,,Unsold,0,
+258,Dinesh Bana,2000000.0,WICKETKEEPER,,,,Unsold,0,
+259,Abhimanyu Easwaran,2000000.0,WICKETKEEPER,,,,Unsold,0,
+260,Sumit Kumar,2000000.0,WICKETKEEPER,,,,Unsold,0,
+261,Lance Morris,3000000.0,BOWLER,,,,Unsold,0,
+262,Mujtaba Yousuf,2000000.0,BOWLER,,,,Unsold,0,
+263,Chintal Gandhi,2000000.0,BOWLER,,,,Unsold,0,
+264,Shreyas Gopal,2000000.0,BOWLER,,,SRH,Unsold,0,
+265,S Midhun,2000000.0,BOWLER,,,,Unsold,0,
+266,Izharulhuq Naveed,2000000.0,BOWLER,,,,Unsold,0,
+267,Travis Head,20000000.0,BATSMAN,,,,Unsold,0,
+268,Dawid Malan,1500000.0,BATSMAN,,,,Unsold,0,
+269,Sherfane Rutherford,1500000.0,BATSMAN,,,RCB,Unsold,0,
+270,Paul Stirling,5000000.0,BATSMAN,,,,Unsold,0,
+271,Rassie Van Der Dussen,20000000.0,BATSMAN,,,RR,Unsold,0,
+272,Daryl Mitchell,10000000.0,ALL-ROUNDER,,,RR,Unsold,0,
+273,Mohammad Nabi,10000000.0,ALL-ROUNDER,,,KKR,Unsold,0,
+274,Jimmy Neesham,20000000.0,ALL-ROUNDER,,,RR,Unsold,0,
+275,Wayne Parnell,7500000.0,ALL-ROUNDER,,,,Unsold,0,
+276,Dasun Shanaka,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+277,Taskin Ahmed,5000000.0,BOWLER,,,,Unsold,0,
+278,Dushmanta Chameera,5000000.0,BOWLER,,,LSG,Unsold,0,
+279,Riley Meredith,1500000.0,BOWLER,,,MI,Unsold,0,
+280,Blessing Muzarabani,5000000.0,BOWLER,,,,Unsold,0,
+281,Sandeep Sharma,5000000.0,BOWLER,,,PBKS,Unsold,0,
+282,Johnson Charles,5000000.0,WICKETKEEPER,,,,Unsold,0,
+283,Andre Fletcher,5000000.0,WICKETKEEPER,,,,Unsold,0,
+284,Shai Hope,10000000.0,WICKETKEEPER,,,,Unsold,0,
+285,Tom Latham,10000000.0,WICKETKEEPER,,,,Unsold,0,
+286,Joshua Philippe,7500000.0,WICKETKEEPER,,,,Unsold,0,
+287,Lorcan Tucker,5000000.0,WICKETKEEPER,,,,Unsold,0,
+288,Shahbaz Nadeem,5000000.0,BOWLER,,,LSG,Unsold,0,
+289,Ish Sodhi,7500000.0,BOWLER,,,,Unsold,0,
+290,Sachin Baby,2000000.0,BATSMAN,,,,Unsold,0,
+291,Ashwin Hebbar,2000000.0,BATSMAN,,,DC,Unsold,0,
+292,Pukhraj Mann,2000000.0,BATSMAN,,,,Unsold,0,
+293,Akshat Raghuwanshi,2000000.0,BATSMAN,,,,Unsold,0,
+294,Himanshu Rana,2000000.0,BATSMAN,,,,Unsold,0,
+295,Shoun Roger,2000000.0,BATSMAN,,,,Unsold,0,
+296,Virat Singh,2000000.0,BATSMAN,,,,Unsold,0,
+297,Will Smeed,4000000.0,BATSMAN,,,,Unsold,0,
+298,Apoorv Wankhade,3000000.0,BATSMAN,,,,Unsold,0,
+299,Gerald Coetzee,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+300,Evan Jones,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+301,Abid Mushtaq,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+302,Suryansh Shedge,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+303,Jagadeesha Suchith,2000000.0,ALL-ROUNDER,,,SRH,Unsold,0,
+304,Ricky Bhui,2000000.0,WICKETKEEPER,,,,Unsold,0,
+305,Baba Indrajith,2000000.0,WICKETKEEPER,,,KKR,Unsold,0,
+306,Sheldon Jackson,2000000.0,WICKETKEEPER,,,KKR,Unsold,0,
+307,Aryan Juyal,2000000.0,WICKETKEEPER,,,MI,Unsold,0,
+308,Kirant Shinde,2000000.0,WICKETKEEPER,,,,Unsold,0,
+309,Luvnith Sisodia,2000000.0,WICKETKEEPER,,,RCB,Unsold,0,
+310,Vishnu Solanki,2000000.0,WICKETKEEPER,,,,Unsold,0,
+311,Aniket Choudhary,3000000.0,BOWLER,,,,Unsold,0,
+312,Ravi Kumar,2000000.0,BOWLER,,,,Unsold,0,
+313,Sushant Mishra,2000000.0,BOWLER,,,SRH,Unsold,0,
+314,Arzan Nagwaswalla,2000000.0,BOWLER,,,,Unsold,0,
+315,Ishan Porel,2000000.0,BOWLER,,,PBKS,Unsold,0,
+316,Akash Singh,2000000.0,BOWLER,,,,Unsold,0,
+317,Basil Thampi,2000000.0,BOWLER,,,MI,Unsold,0,
+318,Paul Van Meekeren,2000000.0,BOWLER,,,,Unsold,0,
+319,Vyshak Vijay Kumar,2000000.0,BOWLER,,,,Unsold,0,
+320,S.Ajith Ram,2000000.0,BOWLER,,,,Unsold,0,
+321,Satyajeet Bachhav,2000000.0,BOWLER,,,,Unsold,0,
+322,Tejas Baroka,2000000.0,BOWLER,,,RR,Unsold,0,
+323,Yuvraj Chudasama,2000000.0,BOWLER,,,,Unsold,0,
+324,Peter Hatzoglou,2000000.0,BOWLER,,,,Unsold,0,
+325,Karthik Meiyappan,2000000.0,BOWLER,,,,Unsold,0,
+326,Shivam Sharma,2000000.0,BOWLER,,,,Unsold,0,
+327,Reeza Hendricks,5000000.0,BATSMAN,,,,Unsold,0,
+328,Christiaan Jonker,5000000.0,BATSMAN,,,,Unsold,0,
+329,Brandon King,5000000.0,BATSMAN,,,,Unsold,0,
+330,Chris Lynn,20000000.0,BATSMAN,,,,Unsold,0,
+331,Karun Nair,5000000.0,BATSMAN,,,RR,Unsold,0,
+332,Pathum Nissaanka,5000000.0,BATSMAN,,,,Unsold,0,
+333,Jason Roy,1500000.0,BATSMAN,,,GT,Unsold,0,
+334,Gurkeerat Singh,5000000.0,BATSMAN,,,GT,Unsold,0,
+335,Harry Tector,5000000.0,BATSMAN,,,,Unsold,0,
+336,Najibullah Zadran,5000000.0,BATSMAN,,,,Unsold,0,
+337,Sean Abbott,1500000.0,ALL-ROUNDER,,,SRH,Unsold,0,
+338,Qais Ahmad,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+339,Charith Asalanka,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+340,Michael Bracewell,10000000.0,ALL-ROUNDER,,,,Unsold,0,
+341,Dominic Drakes,5000000.0,ALL-ROUNDER,,,GT,Unsold,0,
+342,George Garton,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+343,Chamika Karunaratne,5000000.0,ALL-ROUNDER,,,KKR,Unsold,0,
+344,Jamie Overton,20000000.0,ALL-ROUNDER,,,,Unsold,0,
+345,Sandeep Warrier,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+346,Ben Dwarshuis,5000000.0,BOWLER,,,,Unsold,0,
+347,Richard Gleeson,5000000.0,BOWLER,,,,Unsold,0,
+348,Lahiru Kumara,5000000.0,BOWLER,,,,Unsold,0,
+349,Dilshan Madushanka,5000000.0,BOWLER,,,,Unsold,0,
+350,Billy Stanlake,5000000.0,BOWLER,,,,Unsold,0,
+351,Andrew Tye,10000000.0,BOWLER,,,LSG,Unsold,0,
+352,Luke Wood,10000000.0,BOWLER,,,,Unsold,0,
+353,Priyansh Arya,2000000.0,BATSMAN,,,,Unsold,0,
+354,Matthew Breetzke,2000000.0,BATSMAN,,,,Unsold,0,
+355,Shivam Chauhan,2000000.0,BATSMAN,,,,Unsold,0,
+356,Rahul Gahlaut,2000000.0,BATSMAN,,,,Unsold,0,
+357,Sudip Gharami,2000000.0,BATSMAN,,,,Unsold,0,
+358,C. Hari Nishaanth,2000000.0,BATSMAN,,,CSK,Unsold,0,
+359,Amandeep Khare,2000000.0,BATSMAN,,,,Unsold,0,
+360,Bhanu Pania,2000000.0,BATSMAN,,,,Unsold,0,
+361,Ekant Sen,2000000.0,BATSMAN,,,,Unsold,0,
+362,Akash Singh,2000000.0,BATSMAN,,,,Unsold,0,
+363,Himanshu Bisht,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+364,Mickil Jaiswal,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+365,G.Aniketh Reddy,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+366,Atit Sheth,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+367,M. Siddharth,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+368,Tanay Thyagarajann,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+369,Sumeet Verma,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+370,Sanjay Yadav,2000000.0,ALL-ROUNDER,,,MI,Unsold,0,
+371,Ajitesh Guruswamy,2000000.0,WICKETKEEPER,,,,Unsold,0,
+372,Yash Kothari,2000000.0,WICKETKEEPER,,,,Unsold,0,
+373,Suresh Kumar,2000000.0,WICKETKEEPER,,,,Unsold,0,
+374,Kumar Kushagra,2000000.0,WICKETKEEPER,,,,Unsold,0,
+375,Anmol Malhotra,2000000.0,WICKETKEEPER,,,,Unsold,0,
+376,Robin Minz,2000000.0,WICKETKEEPER,,,,Unsold,0,
+377,Agniv Pan,2000000.0,WICKETKEEPER,,,,Unsold,0,
+378,Priyesh Patel,2000000.0,WICKETKEEPER,,,,Unsold,0,
+379,Mitesh Patel,2000000.0,WICKETKEEPER,,,,Unsold,0,
+380,Abishek Porel,2000000.0,WICKETKEEPER,,,,Unsold,0,
+381,Bharat Sharma,2000000.0,WICKETKEEPER,,,,Unsold,0,
+382,Vivek Singh,2000000.0,WICKETKEEPER,,,,Unsold,0,
+383,Abhijeet Tomar,2000000.0,WICKETKEEPER,,,KKR,Unsold,0,
+384,Basit Bashir,2000000.0,BOWLER,,,,Unsold,0,
+385,Nandre Burger,2000000.0,BOWLER,,,,Unsold,0,
+386,Rasikh Dar,2000000.0,BOWLER,,,KKR,Unsold,0,
+387,Sakib Hussain,2000000.0,BOWLER,,,,Unsold,0,
+388,Waseem Khanday,2000000.0,BOWLER,,,,Unsold,0,
+389,Ravi Kiran Majeti,2000000.0,BOWLER,,,,Unsold,0,
+390,Lukman Hussain Meriwala,2000000.0,BOWLER,,,,Unsold,0,
+391,Anuj Raj,2000000.0,BOWLER,,,,Unsold,0,
+392,Ankit Singh Rajpoot,2000000.0,BOWLER,,,LSG,Unsold,0,
+393,Prince Yadav,2000000.0,BOWLER,,,,Unsold,0,
+394,Prithviraj Yarra,2000000.0,BOWLER,,,,Unsold,0,
+395,Mushtaq Beg,2000000.0,BOWLER,,,,Unsold,0,
+396,Rocky Bhasker,2000000.0,BOWLER,,,,Unsold,0,
+397,Sanjith Devaraj,2000000.0,BOWLER,,,,Unsold,0,
+398,Allah Mohammad,2000000.0,BOWLER,,,,Unsold,0,
+399,Lalit Mohan,2000000.0,BOWLER,,,,Unsold,0,
+400,Bhuwan Rohilla,2000000.0,BOWLER,,,,Unsold,0,
+401,Aman Sharma,2000000.0,BOWLER,,,,Unsold,0,
+402,Manav Suthar,2000000.0,BOWLER,,,,Unsold,0,
+403,Tom Curran,7500000.0,ALL-ROUNDER,,,,Unsold,0,
+404,Moises Henriques,10000000.0,ALL-ROUNDER,,,,Unsold,0,
+405,Afif Hossain,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+406,Scott Kuggeleijn,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+407,Sisanda Magala,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+408,Craig Overton,20000000.0,ALL-ROUNDER,,,,Unsold,0,
+409,Darcy Short,7500000.0,ALL-ROUNDER,,,,Unsold,0,
+410,Dhananjaya Silva,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+411,Dunith Wellalage,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+412,Varun Aaron,5000000.0,BOWLER,,,GT,Unsold,0,
+413,Sheldon Cottrel,5000000.0,BOWLER,,,,Unsold,0,
+414,Nathan Coulter-Nile,1500000.0,BOWLER,,,RR,Unsold,0,
+415,Daryn Dupavillon,5000000.0,BOWLER,,,,Unsold,0,
+416,Matt Henry,10000000.0,BOWLER,,,,Unsold,0,
+417,Dhawal Kulkarni,5000000.0,BOWLER,,,,Unsold,0,
+418,Tymal Mills,20000000.0,BOWLER,,,MI,Unsold,0,
+419,David Payne,7500000.0,BOWLER,,,,Unsold,0,
+420,Barinder Sran,5000000.0,BOWLER,,,,Unsold,0,
+421,Glenton Stuurman,5000000.0,BOWLER,,,,Unsold,0,
+422,Anirudh Balachander,2000000.0,BATSMAN,,,,Unsold,0,
+423,Gourav Choudhary,2000000.0,BATSMAN,,,,Unsold,0,
+424,Saurav Chuahan,2000000.0,BATSMAN,,,,Unsold,0,
+425,Kumar Deobrat,2000000.0,BATSMAN,,,,Unsold,0,
+426,Chirag Gandhi,2000000.0,BATSMAN,,,,Unsold,0,
+427,Arman Jaffer,2000000.0,BATSMAN,,,,Unsold,0,
+428,Madhav Kaushik,2000000.0,BATSMAN,,,,Unsold,0,
+429,Priyank Panchal,2000000.0,BATSMAN,,,,Unsold,0,
+430,Ayush Pandey,2000000.0,BATSMAN,,,,Unsold,0,
+431,Rohan Patil,2000000.0,BATSMAN,,,,Unsold,0,
+432,Sanjay Ramaswamy,2000000.0,BATSMAN,,,,Unsold,0,
+433,Siddharth Yadav,2000000.0,BATSMAN,,,,Unsold,0,
+434,Rehan Ahmed,4000000.0,ALL-ROUNDER,,,,Unsold,0,
+435,Prayas Barman,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+436,Rahul Buddhi,2000000.0,ALL-ROUNDER,,,MI,Unsold,0,
+437,Vaisakh Chandran,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+438,Writtick Chatterjee,2000000.0,ALL-ROUNDER,,,PBKS,Unsold,0,
+439,Prashant Chopra,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+440,Harsh Dubey,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+441,Tanush Kotian,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+442,Ninad Rathva,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+443,B. Surya,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+444,Jordan Thompson,4000000.0,ALL-ROUNDER,,,,Unsold,0,
+445,Shivank Vashisth,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+446,Ankush Bains,2000000.0,WICKETKEEPER,,,,Unsold,0,
+447,Christopher Benjamin,2000000.0,WICKETKEEPER,,,,Unsold,0,
+448,Connor Esterhuizen,2000000.0,WICKETKEEPER,,,,Unsold,0,
+449,Mohd Arslan Khan,2000000.0,WICKETKEEPER,,,,Unsold,0,
+450,Mamidi Krishna,2000000.0,WICKETKEEPER,,,,Unsold,0,
+451,Fazil Makaya,2000000.0,WICKETKEEPER,,,,Unsold,0,
+452,Akshdeep Nath,2000000.0,WICKETKEEPER,,,,Unsold,0,
+453,Deepak Punia,2000000.0,WICKETKEEPER,,,,Unsold,0,
+454,Ateev Saini,2000000.0,WICKETKEEPER,,,,Unsold,0,
+455,Bipin Saurabh,2000000.0,WICKETKEEPER,,,,Unsold,0,
+456,B.R. Sharath,2000000.0,WICKETKEEPER,,,,Unsold,0,
+457,Yashovardhan Singh,2000000.0,WICKETKEEPER,,,,Unsold,0,
+458,Lakshay Thareja,2000000.0,WICKETKEEPER,,,,Unsold,0,
+459,Mohit Avasthi,2000000.0,BOWLER,,,,Unsold,0,
+460,Ottneil Baartman,2000000.0,BOWLER,,,,Unsold,0,
+461,Gurnoor Singh Brar,2000000.0,BOWLER,,,,Unsold,0,
+462,Shahrukh Dar,2000000.0,BOWLER,,,,Unsold,0,
+463,Thomas Helm,4000000.0,BOWLER,,,,Unsold,0,
+464,Pankaj Jaswal,2000000.0,BOWLER,,,,Unsold,0,
+465,Venkatesh Muralidhara,2000000.0,BOWLER,,,,Unsold,0,
+466,Geet Puri,2000000.0,BOWLER,,,,Unsold,0,
+467,E. Sanketh,2000000.0,BOWLER,,,,Unsold,0,
+468,Ajay Sarkar,2000000.0,BOWLER,,,,Unsold,0,
+469,Ashok Sharma,2000000.0,BOWLER,,,,Unsold,0,
+470,Kanwar Singh,2000000.0,BOWLER,,,,Unsold,0,
+471,Fabian Allen,5000000.0,ALL-ROUNDER,,,MI,Unsold,0,
+472,Carlos Brathwaite,7500000.0,ALL-ROUNDER,,,,Unsold,0,
+473,Roston Chase,10000000.0,ALL-ROUNDER,,,,Unsold,0,
+474,Rahkeem Cornwall,10000000.0,ALL-ROUNDER,,,,Unsold,0,
+475,Karim Janat,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+476,Keshav Maharaj,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+477,Pawan Negi,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+478,Keemo Paul,5000000.0,ALL-ROUNDER,,,,Unsold,0,
+479,Shivam Chaudhary,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+480,Ashwin Das,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+481,James Fuller,4000000.0,ALL-ROUNDER,,,,Unsold,0,
+482,Chirag Jani,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+483,Akshay Karnewar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+484,Bhagmender Lather,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+485,Lone Muzaffar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+486,Pulkit Narang,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+487,Rohit Rayudu,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+488,Sameer Rizvi,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+489,Tunish Sawkar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+490,Auqib Dar,2000000.0,BOWLER,,,,Unsold,0,
+491,Mukhtar Hussain,2000000.0,BOWLER,,,,Unsold,0,
+492,Ashwani Kumar,2000000.0,BOWLER,,,,Unsold,0,
+493,Hemant Kumar,2000000.0,BOWLER,,,,Unsold,0,
+494,Nathan McAndrew,2000000.0,BOWLER,,,,Unsold,0,
+495,Rajesh Mohanty,2000000.0,BOWLER,,,,Unsold,0,
+496,Ravi Sharma,2000000.0,BOWLER,,,,Unsold,0,
+497,Vikash Singh,2000000.0,BOWLER,,,,Unsold,0,
+498,Ruben Trumpelmann,2000000.0,BOWLER,,,,Unsold,0,
+499,Koushik Vasuki,2000000.0,BOWLER,,,,Unsold,0,
+500,Vasu Vats,2000000.0,BOWLER,,,,Unsold,0,
+501,Shubham Agrawal,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+502,Baba Aparajith,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+503,Anshul Kamboj,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+504,Azim Kazi,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+505,Dev Lakra,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+506,Jitender Pal,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+507,Ritwik Roy Chowdhury,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+508,Utkarsh Singh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+509,Shubham Singh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+510,Avneesh Sudha,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+511,Asad Jamil Ahmed,2000000.0,BOWLER,,,,Unsold,0,
+512,Bandaru Ayyappa,2000000.0,BOWLER,,,,Unsold,0,
+513,Aashish Bhatt,2000000.0,BOWLER,,,,Unsold,0,
+514,McKenny Clarke,2000000.0,BOWLER,,,,Unsold,0,
+515,Shubham Kapse,2000000.0,BOWLER,,,,Unsold,0,
+516,Gourav Koul,2000000.0,BOWLER,,,,Unsold,0,
+517,Raunak Kumar,2000000.0,BOWLER,,,,Unsold,0,
+518,Trilok Nag,2000000.0,BOWLER,,,,Unsold,0,
+519,Atal Bihari Rai,2000000.0,BOWLER,,,,Unsold,0,
+520,Ramon Simmonds,2000000.0,BOWLER,,,,Unsold,0,
+521,Rajeev Singh,2000000.0,BOWLER,,,,Unsold,0,
+522,Mohd. Wasim,2000000.0,BOWLER,,,,Unsold,0,
+523,Atharva Ankolekar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+524,Khizar Dafedar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+525,Naman Dhir,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+526,Sahil Dhiwan,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+527,Sampark Gupta,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+528,Jordan Hermann,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+529,Hayden Kerr,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+530,Salman Khan,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+531,Sairaj Patil,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+532,Divyaansh Saxena,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+533,Purnank Tyagi,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+534,Prince Yadav,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+535,Deepraj Gaonkar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+536,Shubham Garhwal,2000000.0,ALL-ROUNDER,,,RR,Unsold,0,
+537,Benny Howell,4000000.0,ALL-ROUNDER,,,PBKS,Unsold,0,
+538,Deepesh Nailwal,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+539,Arjun Rapria,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+540,Shashwat Rawat,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+541,Sumit Ruikar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+542,Shivam Sharma,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+543,Rajandeep Singh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+544,Anunay Singh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+545,Digvesh Singh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+546,Pranshu Vijayran,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+547,Prerit Dutta,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+548,Ramakrishna Ghosh,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+549,Shubhang Hegde,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+550,Shamshuzama Kazi,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+551,Ayaz Khan,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+552,Amit Pachhara,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+553,Akul Pandove,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+554,Garv Sangwan,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+555,Shubham Sharma,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+556,Amit Yadav,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+557,Amit Ali,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+558,Rishabh Chauhan,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+559,Matthew Forde,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+560,Sammar Gajjar,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+561,Rajneesh Gurbani,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+562,Divyansh Joshi,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+563,Dhruv Patel,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+564,Jack Prestwidge,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+565,Aditya Sarvate,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+566,Sagar Solanki,2000000.0,ALL-ROUNDER,,,,Unsold,0,
+567,Prenelan Subrayen,2000000.0,ALL-ROUNDER,,,,Unsold,0,

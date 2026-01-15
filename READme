@@ -1,0 +1,71 @@
+# IPL 2023 Auction Data Analysis
+
+## Project Overview
+This project analyzes the **IPL 2023 auction dataset** using Python libraries such as **Pandas, NumPy, Matplotlib, and Seaborn**. The analysis provides insights into player prices, team spending, role distributions, and composition of Indian vs overseas players.  
+
+The goal is to perform **Exploratory Data Analysis (EDA)** and visualize key trends in the auction.
+
+---
+
+## Dataset
+The dataset contains details of players in the IPL 2023 auction including:  
+
+- **Player** – Name of the player  
+- **Team** – Team that bought the player  
+- **Role** – Player role (Batsman, Bowler, All-rounder, Wicket-keeper)  
+- **Price in ₹ Cr.** – Auction price  
+- **Country** – Player's nationality  
+
+> You can upload the dataset directly in Google Colab or mount Google Drive.
+
+---
+
+## Libraries Used
+- `pandas` – Data manipulation and analysis  
+- `numpy` – Numerical operations  
+- `matplotlib` – Data visualization  
+- `seaborn` – Statistical data visualization  
+
+---
+
+## Steps Performed
+1. **Dataset Upload & Loading** – Upload CSV in Colab and load it using Pandas.  
+2. **Basic Exploration** – Checked shape, columns, missing values, and statistics.  
+3. **Auction Price Analysis** – Visualized distribution of player auction prices.  
+4. **Top Expensive Players** – Listed top 10 highest priced players.  
+5. **Team Spending Analysis** – Total spend per team visualized.  
+6. **Role-wise Distribution** – Count of players by role.  
+7. **Indian vs Overseas Players** – Pie chart showing player types.  
+8. **Average Price by Role** – Compared average auction prices across roles.  
+9. **Team Composition by Role** – Count of players in each role per team.  
+10. **Save Processed Data** – Exported the cleaned and processed dataset.
+
+---
+
+## Insights
+- Top spending teams and most expensive players are highlighted.  
+- Batsmen and All-rounders generally command higher prices.  
+- Teams have a balanced composition of roles to maximize performance.  
+- Majority of players are Indian, but overseas players are crucial for team balance.  
+
+---
+
+## How to Run
+1. Open the project in **Google Colab**.  
+2. Upload the `IPL_Squad_2023_Auction_Dataset.csv` file.  
+3. Run all cells sequentially.  
+4. Visualizations and processed CSV (`IPL_2023_Processed.csv`) will be generated.  
+
+---
+
+## Output
+- Histograms, bar plots, and pie charts summarizing the auction data.  
+- Top 10 expensive players table.  
+- Team-wise and role-wise insights.  
+- Cleaned dataset saved as CSV.
+
+---
+
+## Author
+**Sahil Choudhary**   
+
